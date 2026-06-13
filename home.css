@@ -1,0 +1,62 @@
+body {
+   background-image: url(Background1.png); /*setting up the background image*/
+   background-size: cover;
+   background-position-x: center;
+   background-position-y: center;
+   background-repeat: no-repeat;
+   font-size: 16px;
+   margin: 0;
+   padding: 0;
+   background-attachment: fixed; /*all of this ensures that the background image is completely filling the page and that it doesnt overflow when the screen changes size*/
+}
+
+.button1{ /*student login button*/
+ background-color: #38B6FF;
+ border: 4;
+ border-color: #38B6FF;
+}
+
+.button2{ /*student signup button*/
+ background-color: transparent;
+ border: 4;
+ border-color: #a1c8df;
+ border-style:double;
+}
+
+.button3{ /*Learn More button*/
+ background-color: #098d3a;
+ border: 0;
+ color: White;
+ padding: 5px 7px;
+}
+
+
+.button{ /*sets up the font size and color of the text inside every button*/
+ font-size: 25px;
+ color: white;
+ padding: 5px 7px; /*formats the width and height of every button*/
+ border-radius: 6px; /*rounds the edges of the button boxes to look smoother*/
+}
+
+
+.button:hover{
+   opacity: 0.6; /*Blurs the button when curson is hovering the button*/
+   cursor: pointer; /* Changes cursor to pointer when hovering the button*/
+}
+
+
+.Intro{ /*contains the introductory text*/
+   color: white;
+   padding: 325px 180px; /*determines the location of the introductory text segment*/
+   font-family: 'Poppins', sans-serif;
+}
+
+
+.h1{
+ font-size: 3rem;
+}
+
+
+.h2{
+ font-size: 1.5em;
+}

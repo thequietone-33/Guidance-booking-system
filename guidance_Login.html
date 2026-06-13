@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="login.js" defer></script> <!--Adding defer is important to ensure that the script is executed after the HTML is fully parsed.-->
+</head>
+<body>
+    <div style="display: flex; flex-direction: column; align-items: center; margin-top: 50px;"> 
+        <img src="Guidance_icon.png" alt="Guidance Icon" style="width:70px;height:70px; margin:auto; display:flex; justify-content: center;">
+        <h2>Welcome back Counselor</h2>
+        <form id = 'guidanceLoginForm'  style="display: flex; flex-direction: column; align-items: center;">
+            <label for="guidanceUsername">Username/Email</label><br>
+            <input type="text" id="guidanceUsername" name="guidanceUsername"><br>
+            <label for="guidancePassword">Password</label><br>
+            <input type="password" id="guidancePassword" name="guidancePassword"><br><br>
+            <button type="submit" style="background-color: rgb(4, 108, 0); color: white; padding: 10px; padding-left: 65px; padding-right: 65px;"> Log In </button>
+        </form>
+
+        <p id="guidanceErrorMessage" style="color:red;"></p>
+        <button onclick="location.href='student_login.html'" style="background-color: rgb(1, 39, 104); color: white; padding: 10px; padding-left: 40px; padding-right: 40px;">
+            Student Login
+        </button>   
+    </div>
+</body>
+</html>

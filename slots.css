@@ -1,0 +1,81 @@
+.slot-container{ /*Contains the columns for each guidance counselors*/
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   width: 100%;
+   height: 100%;
+   padding: 30px 80px; /*Arrange the columns to be evenly spaced out and uniform*/
+   box-sizing: border-box;
+   background-color: #ffffff;
+   border-radius: 10px;
+}
+
+
+.Guidance1, .Guidance2, .Guidance3 {
+   display: flex;
+   flex-direction: column; /*Arrange each guidance counselor section to a column*/
+   gap: 20px;
+   flex: 1;
+   max-width: 265px;
+   background-color: rgb(168, 166, 115); /*This makes a box for each column to give better visual division*/
+   padding: 15px; /*size of each guidance counselor box*/
+   border-radius: 16px;
+   text-align: center;
+}
+
+
+.slot-button{ /*Design formatting for the slots*/
+   background-color: #e0e0e0;
+   border: 1px solid #999;
+   padding: 15px 20px;
+   text-align: center;
+   padding: 20px; /*size of each period slot box*/
+   font-size: large;
+   margin-bottom: 10px;
+   border-radius: 15px;
+   box-shadow: 0 10px 25px rgb(55, 108, 61), 0 2px 6px rgba(55, 163, 109, 0.1); /* This creates a slight shadow on the buttons for depth and detail*/
+}
+
+
+.slot-button:hover{
+   background: #36538e; /* Changes the color of button when the cursor hovers it*/
+   color: #ffffff;
+   cursor: pointer; /* Changes cursor to pointer when hovering the button*/
+}
+
+/*.Guidance1, .Guidance2, .Guidance3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.slot-button{
+    padding: 20px;
+    font-size: large;
+    margin-bottom: 10px;
+}
+
+.Guidance1{
+    position: absolute; 
+    top: 30px;
+    left: 300 px;   
+}
+
+.Guidance2{
+    position: absolute; 
+    top: 30px;
+    right: 300px; 
+}
+
+.Guidance3{
+    position: absolute;
+    top: 30px;
+    right: 30px; 
+}
+
+.slot-button:hover{
+    background: #00046d;
+    color: #ffffff;
+}
+*/

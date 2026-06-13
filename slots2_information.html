@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="slots_info.css">
+    <script src="slots.js" defer></script>
+    <script src="slots2.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="sidenav">
+        <img src="Guidance_icon.png" alt="Guidance Icon" style="width:50px;height:50px;" class="icon" onclick="toggleSidebar()">
+        <h2 style="color: white; margin-bottom: 20px;"> Guidance Booking </h2>
+        <img src ="Home.png" alt="Home_blue Icon" style="width:38px;height:38px;" class="icon">
+        <a href="student_Dashboard.html">Home</a>
+        <img src ="Booking_blue.png" alt="Booking Icon" style="width:38px;height:38px;" class="icon">
+        <a href="student_Booking.html">Book Appointment</a>
+        <img src ="about.png" alt="About Icon" style="width:38px;height:38px;" class="icon">
+        <a href="learnmore.html">About Guidance</a>
+    </div>
+    <div class="main">
+        <div class="information" id ="save-content"> 
+            <h2>Guidance Appointment with <span id="info-teacher"></span></h2>
+            <p>Date: <span id="info-date"></span></p>
+            <p>Time: <span id="info-time"></span></p>
+            <p>Student number: </p>
+            <p contenteditable="true" class="paragraph"> </p>
+            <label for="reason">Reason:</label>
+            <select name="reason" id="reason">
+                <option value="Career planning concern">Career planning concern</option>
+                <option value="Educational concern">Educational concern</option>
+                <option value="Personal concern">Personal concern</option>
+                <option value="Social concern">Social concern</option>
+                <option value ="Other"> Other</option>
+            </select>
+            <p>Information about the situation: </p>
+            <p contenteditable="true" class="paragraph"> </p>
+            <button class = "cancel" onclick="location.href='slots2.html'"> Cancel </button>
+            <button class = "submit" onclick=" submitButton()"> Submit </button>
+        </div>
+    </div>
+</body>
+</html>

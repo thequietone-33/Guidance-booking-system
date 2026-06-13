@@ -1,0 +1,55 @@
+.sidenav{
+    height: 100%;
+    width: 285px;
+    position: fixed; /*Fixed sidebar that stays in place when you scroll*/
+    z-index: 1;
+    top: 0; 
+    left: 0;
+    background-color: #0E0A5D;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.sidenav a{
+    padding: 6px 8px 6px 16px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #ffffff;
+    display: block;
+    transition: 0.3s;
+    margin-bottom: 15px;
+}
+
+.sidenav a:hover{
+    color: #38B6FF;
+}
+.main{
+    margin-left: 285px; /*Same width as the sidebar*/
+    padding: 0px 10px;
+    background-color: rgb(218, 218, 218); 
+    padding: 20px;
+
+}
+.icon{
+    float: left;
+    margin-left: 10px;
+    display: flex;
+    text-align: center;
+    margin-right: 8px;
+}
+
+.toggle-btn{
+    position: absolute;
+    left: 290px;
+    top: 20px;
+    cursor: pointer;
+    display: block;
+}
+
+.sidenav.collapsed{
+    opacity: 0;
+    pointer-events: none;
+    width: 75px; 
+}

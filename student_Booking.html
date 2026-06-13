@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Book Appointment</title>
+   <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="student_booking.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <script src="student_booking.js" defer></script>
+</head>
+<body>
+   <div class="sidenav">
+       <img src="Guidance_icon.png" alt="Guidance Icon" style="width:50px;height:50px;" class="icon" onclick="toggleSidebar()">
+       <h2 style="color: white; margin-bottom: 20px;"> Guidance Booking </h2>
+       <img src ="Home.png" alt="Home_blue Icon" style="width:38px;height:38px;" class="icon">
+       <a href="student_Dashboard.html">Home</a>
+       <img src ="Booking_blue.png" alt="Booking Icon" style="width:38px;height:38px;" class="icon">
+       <a href="student_Booking.html">Book Appointment</a>
+       <img src ="about.png" alt="About Icon" style="width:38px;height:38px;" class="icon">
+       <a href="learnmore.html">About Guidance</a>
+   </div>
+
+
+
+
+   <div class="main">
+        <div class="content-container">
+            <div class="calendar-column">
+                <div class="calendar">
+                    <div class="header">
+                        <button id ="prevBtn">
+                            <i class ="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="monthYear" id="monthYear"></div>
+                        <button id="nextBtn">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="days">
+                        <div class="day">Sun</div>
+                        <div class="day">Mon</div>
+                        <div class="day">Tue</div>
+                        <div class="day">Wed</div>
+                        <div class="day">Thu</div>
+                        <div class="day">Fri</div>
+                        <div class="day">Sat</div>
+                    </div>
+                    <div class="dates" id="dates"> </div>
+                </div>
+            </div>
+            <div class="info-column">
+                <div class="counselor-row">
+                    <div class="counselor-box">
+                        <h2>Ms. Tanrikulu (A-G)</h2>
+                        <p>sevil.tanrikulu@tdsb.on.ca</p>
+                    </div>
+                    <div class="counselor-box">
+                        <h2>Ms. Allison (O-H)</h2>
+                        <p>catherine.allison@tdsb.on.ca</p>
+                    </div>
+                    <div class="counselor-box">
+                        <h2>Ms Pavlic-Trias (P-Z, APGA)</h2>
+                        <p>danijela.pavlic-trias@tdsb.on.ca</p>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+       
+    </div>
+</div>
+</html>

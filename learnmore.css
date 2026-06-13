@@ -1,0 +1,62 @@
+.guidancelistsection{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.guidance-table{
+    width: 100%; /*Make the table take up the full width of its container*/
+    border-collapse: collapse; /*Remove the space between table cells*/
+    text-align: center; /*Center the text in the table cells*/
+}
+.guidance-table th, .guidance-table td{
+    border: 1px solid #161616; /*Add a border to the table cells*/
+    padding: 10px; /*Add some padding to the table cells for better readability*/
+   background-color: rgb(168, 166, 115); /*Set the background color of the table cells*/
+}
+
+.bookingsection-container{ /*Style for the booking information section*/
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /*Add a subtle shadow to the section for better visual separation*/
+    margin-bottom: 20px;
+    display: flex; /*Use flexbox to arrange the content in a row*/
+    align-items: center; /*Vertically center the content*/
+    gap: 20px; /*Add some space between the calendar icon and the text*/
+}
+
+.servicessection-container{ /*Style for the services information section*/
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /*Add a subtle shadow to the section for better visual separation*/
+    margin-bottom: 20px;
+}
+.services-section{
+display: flex;  
+justify-content: space-between;
+align-items: flex-start;/*aligns the top of the images to the top of the list*/
+width: 100%;
+margin-top: 15px; /* Adding a clean gap between the header and the list*/
+}
+.services-list{
+   flex: 1; /* Allows the text to take remaining space on the left*/
+   text-align: left;
+   margin: 0;
+   padding-left: 40px;
+   padding-right: 100px;
+}
+.service-images{
+   display: flex;
+   flex-direction: column; /*Stacks the images on top of each other*/
+   gap: 10px; /*Adding space between images*/
+   margin-left: auto; /*Adding space between text and images*/
+   margin-right: min(40%,60px);
+}
+.imgg{
+   width: 250px;
+   height: auto; /*This keeps the images proportional to what the width size is*/
+}

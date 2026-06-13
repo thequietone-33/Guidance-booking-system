@@ -1,0 +1,149 @@
+.calendar, .header, .monthYear, .header button, .days, .day, .dates, .date, .guidanceCounselor {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.calendar{
+    font-family: 'Poppins', sans-serif; 
+    min-height: auto;
+    display: flex;
+    justify-content: top;
+    align-items: center;
+    background: #a5a5a5;
+
+    width: 380px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0px 10px rgba(0,0,0,0.3);   
+}
+.content-container{ /*div container to put together the calendar and info portions together*/
+   display: flex;
+   flex-direction: row;
+   gap: 40px;
+   padding: 30px;
+   background-color: #e0e0e0;
+   border-radius: 12px;
+   align-items: flex-start;
+}
+
+
+.calendar-column{
+flex: 0 0 auto; /*prevents calendar from shrinking or stretching*/
+}
+
+
+.info-column{ /*sets up the information section for each guidance counsilors*/
+flex: 1;
+font-family: 'Inter', sans-serif;
+color: #333333;
+}
+
+
+.counselor-row{ /*sets up the format and positioning of counsilor information*/
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax( 250px, 1fr));
+   gap: 20px;
+   margin-top: 15px;
+}
+
+
+.counselor-box{ /*sets up the formatting of the counsilor info boxes*/
+   background-color: #ffffff;
+   padding: 20px;
+   border-radius: 12px;
+   box-shadow: 0 0px 10px rgba(0,0,0,0.3);  
+   border: 1px solid rgba(0,0,0,0.15);
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.monthYear{
+    text-align: center;
+    font-weight: 600;
+    width: 150px;
+}
+
+.header button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 50%;
+    background: #ffffff;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    box-shadow: 0 0px 4px rgba(0,0,0,0.2);
+}
+.days{
+    display:grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+.day{
+    text-align: center;
+    padding: 5px;
+    color: #999FA6;
+    font-weight: 500;
+}
+.dates{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+
+.date{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+    font-weight: 600;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.date.active{
+    color: rgb(163, 35, 35);
+}
+.date.active:hover{
+    background: rgb(69, 37, 1);
+    color: rgb(255, 255, 255);
+}
+.date:hover{
+    background: #ffffff;
+    color: #d2d2d2;
+}
+.date.inactive{
+    color: #d2d2d2;
+}
+
+.date.inactive:hover{
+    color:#fff;
+}
+
+.date.available{
+    background: #006016;
+    color: #fff;
+}
+
+.date.available:hover{
+    background: #00400b;
+    color: #fff;
+}
